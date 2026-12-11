@@ -5,6 +5,7 @@
 
     <!-- مودم فقط HTTP ساده در شبکه محلی ارائه می‌دهد -->
     <application
+        android:icon="@drawable/ic_launcher"
         android:label="تغییر اپراتور X28"
         android:supportsRtl="true"
         android:usesCleartextTraffic="true"
