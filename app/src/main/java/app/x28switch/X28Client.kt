@@ -109,7 +109,7 @@ class X28Client(base: String, private val net: Network?) {
         val b64 = Base64.encodeToString(cmd.toByteArray(Charsets.US_ASCII), Base64.NO_WRAP)
         val raw = req(270, "POST", mapOf("atInfo" to b64), if (selection) 100_000 else 12_000).optString("flag")
         if (Regex("(?im)^\\s*(?:ERROR|\\+CME ERROR|\\+CMS ERROR)").containsMatchIn(raw))
-            error("ماژول رادیویی دستور را رد کرد.")
+            error("ماژول رادیویی دستور را رد کرد.\nدستور: $cmd\nپاسخ: ${raw.trim()}")
         return raw
     }
 
