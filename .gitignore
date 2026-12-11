@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.apk
+# فونت در زمان بیلد (CI) دانلود می‌شود
+app/src/main/res/font/
